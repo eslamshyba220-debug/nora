@@ -5,14 +5,14 @@ export default function Hero() {
   return (
     <section className="flex flex-col items-center justify-center min-h-screen pt-20">
       
-      {/* عرض اللوجو من فولدر public */}
+      {/* اللوجو المركزي الكبير */}
       <div className="mb-10">
         <Image 
-          src="/2.PNG" // تأكد أن الاسم مطابق تماماً للاسم في فولدر public
+          src="/hero-bg.png" // الاسم الجديد بحروف صغيرة
           alt="NORA Logo"
-          width={300}  // تقدر تغير العرض حسب ما تشوفه مناسب للوجو
-          height={150} // الارتفاع بيظبط تلقائياً لو استخدمت style={{height: 'auto'}}
-          priority     // ضروري عشان اللوجو يحمل أول حاجة
+          width={300}
+          height={150}
+          priority
           className="object-contain"
         />
       </div>

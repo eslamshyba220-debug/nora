@@ -9,9 +9,9 @@ const inter = Inter({ subsets: ['latin'] })
 export const metadata: Metadata = {
   title: 'NORA | Coming Soon',
   description: 'Digital Experience Studio',
-  // السطر اللي هيغير أيقونة المتصفح (شريط البحث)
+  // تحديث أيقونة المتصفح للاسم الجديد بحروف صغيرة
   icons: {
-    icon: '/3.PNG', // المسار للصورة اللي في فولدر public
+    icon: '/nora-logo.png', 
   },
 }
 

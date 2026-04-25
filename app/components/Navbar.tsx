@@ -3,22 +3,21 @@ import Image from 'next/image'
 
 export default function Navbar() {
   return (
-    // تقليل الـ padding من py-3 لـ py-1.5 لجعل الشريط أنحف
     <nav className="fixed top-0 w-full z-50 bg-[#1a0a2e] border-b border-white/5 px-6 py-1.5 flex justify-between items-center shadow-md">
       
-      {/* --- مكان اللوجو (تم تصغير الـ width والـ height) --- */}
+      {/* لوجو الشريط العلوي */}
       <div className="flex items-center">
         <Image 
-          src="/3.PNG" 
+          src="/nora-logo.png" // الاسم الجديد بحروف صغيرة
           alt="NORA Logo"
-          width={110}  // صغرنا العرض من 150 لـ 110
-          height={45}  // صغرنا الارتفاع ليناسب الشريط الجديد
+          width={110}
+          height={45}
           priority 
           className="object-contain"
         />
       </div>
 
-      {/* --- نص حالة النظام (تصغير المسافات والخط قليلاً) --- */}
+      {/* حالة النظام */}
       <div className="flex items-center gap-2 border border-white/5 rounded-full px-3 py-1 bg-white/5">
         <span className="relative flex h-1.5 w-1.5">
           <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
